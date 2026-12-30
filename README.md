@@ -25,6 +25,6 @@ I am a Software Engineer expanding into heavy backend and systems development, s
 </p>
 
 ## Let's Connect
-* **LinkedIn:** -
-* **Portfolio:** -
+* **LinkedIn:** www.linkedin.com/in/yahyaidris
+* **Portfolio:** [Astraeus Ladon](https://portfolio-astro-chi-azure.vercel.app/)
 * **Email:** yahya.idris.dev@gmail.com

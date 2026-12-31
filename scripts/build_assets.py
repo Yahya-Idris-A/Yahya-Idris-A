@@ -149,8 +149,7 @@ def hero():
     n = len(ROLES)
     for i, role in enumerate(ROLES):
         b += f'<g class="role{" first" if i == 0 else ""}" style="animation-delay:{i * 3 - .3:.1f}s">{text(64, 314, "> " + role, size=24, fill=BRIGHT)}</g>'
-    b += f'<circle class="tw" cx="70" cy="368" r="5" fill="#3fb950"/>'
-    b += text(88, 374, "Available for freelance and full-time roles", size=17)
+    b += text(64, 374, "Available for freelance and full-time roles", size=17)
     b += text(1136, 410, "DRACO / LADON", size=14, fill=INK3, extra='text-anchor="end"')
     b += f'</g><rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="18" fill="none" stroke="{LINE}"/>'
     a = 100 / n
